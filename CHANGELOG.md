@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.4](https://github.com/eopo/pagermon-ingest-adapter-multimon/compare/v1.8.3...v1.8.4) (2026-11-30)
+
+
+### Dependencies
+
+* **core:** update @pagermon/ingest-core to v1.7.5 ([#128](https://github.com/eopo/pagermon-ingest-adapter-multimon/issues/128)) ([ce49522](https://github.com/eopo/pagermon-ingest-adapter-multimon/commit/ce49522fc8e477f94da92403df632ebb74dd44d4))
+
 ## [1.8.3](https://github.com/eopo/pagermon-ingest-adapter-multimon/compare/v1.8.2...v1.8.3) (2026-11-23)
 
 
